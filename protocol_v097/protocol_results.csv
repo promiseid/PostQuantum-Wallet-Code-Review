@@ -1,0 +1,51 @@
+test,expected,actual,invariant,passed,ms
+staged action denied,transition,transition,True,True,0.537
+AI approve without signatures,reviewer,reviewer,True,True,0.599
+missing authority,authority,authority,True,True,17.548
+missing reviewer,reviewer,reviewer,True,True,0.51
+ML missing,authority,authority,True,True,17.858
+SLH missing,authority,authority,True,True,25.872
+ML corrupted,authority,authority,True,True,26.572
+SLH corrupted,authority,authority,True,True,35.355
+wrong domain,domain,domain,True,True,0.012
+wrong account,domain,domain,True,True,0.007
+extra field,schema,schema,True,True,0.003
+boolean nonce,schema,schema,True,True,0.01
+expired,expiry,expiry,True,True,0.588
+far future,expiry,expiry,True,True,0.546
+signed expiry tamper,reviewer,reviewer,True,True,9.315
+role substitution,reviewer,reviewer,True,True,8.834
+fault after state update,internal,internal,True,True,43.297
+activation after rollback,accepted,accepted,True,True,36.167
+activation replay after reopen,nonce,nonce,True,True,0.154
+8 concurrent conflicting or duplicate envelopes,1 accepted; 7 nonce,1 accepted; 7 nonce,True,True,
+rotate no possession,possession,possession,True,True,34.215
+rotate wrong possession,possession,possession,True,True,44.342
+rotate target substitution,reviewer,reviewer,True,True,8.595
+rotate,accepted,accepted,True,True,52.527
+old epoch replay,epoch,epoch,True,True,0.16
+old owner at fresh epoch,authority,authority,True,True,29.938
+new owner,accepted,accepted,True,True,35.304
+recover active forbidden,transition,transition,True,True,0.74
+freeze,accepted,accepted,True,True,53.599
+frozen action,transition,transition,True,True,0.25
+recovery without reviewer,reviewer,reviewer,True,True,0.308
+recovery using current owner,authority,authority,True,True,24.186
+recovery without possession,possession,possession,True,True,32.824
+recovery fault rollback,internal,internal,True,True,53.164
+recovery,accepted,accepted,True,True,51.317
+recovery replay,epoch,epoch,True,True,0.123
+retired owner after recovery,authority,authority,True,True,24.764
+recovered owner,accepted,accepted,True,True,34.067
+timing mock 8,accepted,accepted,True,True,34.435
+timing mock 9,accepted,accepted,True,True,34.5
+timing mock 10,accepted,accepted,True,True,34.658
+timing mock 11,accepted,accepted,True,True,44.267
+timing mock 12,accepted,accepted,True,True,44.569
+timing mock 13,accepted,accepted,True,True,36.587
+timing mock 14,accepted,accepted,True,True,33.566
+timing mock 15,accepted,accepted,True,True,33.984
+timing mock 16,accepted,accepted,True,True,34.371
+timing mock 17,accepted,accepted,True,True,36.463
+timing mock 18,accepted,accepted,True,True,34.329
+timing mock 19,accepted,accepted,True,True,42.868

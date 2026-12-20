@@ -1,0 +1,18 @@
+{
+  "tests": 32,
+  "passed": 32,
+  "final_mode": "active",
+  "final_epoch": 2,
+  "final_nonce": 8,
+  "audit_rows": 8,
+  "retired_owners": 2,
+  "guardian_quorum": "2 of 3 distinct pre-enrolled identities, both PQ signatures per identity",
+  "cooldown_demo_seconds": 600,
+  "crash_exit_code": "73",
+  "raw_dual_signature_bytes_per_role": 20397,
+  "raw_emergency_freeze_signature_bytes_min": 61191,
+  "raw_recovery_stage_signature_bytes_min": 81588,
+  "openssl": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)",
+  "python": "3.12.16",
+  "sqlite": "3.55.0"
+}

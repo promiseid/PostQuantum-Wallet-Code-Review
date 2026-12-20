@@ -1,0 +1,19 @@
+{
+  "checks": 50,
+  "passed": 50,
+  "final_mode": "active",
+  "final_epoch": 2,
+  "final_nonce": 19,
+  "audit_rows": 19,
+  "concurrent_requests": 8,
+  "concurrent_accepted": 1,
+  "timing_mock_ms_median": 88.40899999999999,
+  "timing_mock_ms_min": 64.637,
+  "timing_mock_ms_max": 124.883,
+  "signature_bytes_pair": 20397,
+  "signature_bytes_ordinary": 40794,
+  "signature_bytes_rotate_recover": 61191,
+  "openssl": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)",
+  "python": "3.12.16",
+  "sqlite": "3.55.0"
+}

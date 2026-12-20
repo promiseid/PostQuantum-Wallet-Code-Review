@@ -1,0 +1,33 @@
+test,expected,actual,invariant,passed,ms
+advice alone cannot activate,reviewer,reviewer,True,True,0.156
+activate,accepted,accepted,True,True,32.812
+owner alone cannot emergency freeze,quorum,quorum,True,True,16.91
+one guardian insufficient,quorum,quorum,True,True,33.153
+same guardian cannot count twice,quorum,quorum,True,True,40.06
+guardian ML signature missing,quorum,quorum,True,True,32.112
+quorum without reviewer denied,reviewer,reviewer,True,True,0.653
+emergency freeze without owner key,accepted,accepted,True,True,47.915
+stale emergency freeze replay,nonce,nonce,True,True,0.1
+frozen action denied,transition,transition,True,True,0.121
+start requires target possession,possession,possession,True,True,48.173
+start with quorum,accepted,accepted,True,True,63.876
+pending action denied,transition,transition,True,True,0.18
+cooldown enforced,cooldown,cooldown,True,True,0.134
+cancel requires owner,owner,owner,True,True,16.992
+cancel returns frozen,accepted,accepted,True,True,32.416
+cancelled recovery cannot finish,transition,transition,True,True,0.232
+new target after cancellation,accepted,accepted,True,True,64.174
+pending target binding,target,target,True,True,0.166
+previous cooldown insufficient,cooldown,cooldown,True,True,0.129
+finish requires fresh quorum,quorum,quorum,True,True,32.815
+finish requires target proof,possession,possession,True,True,50.437
+exception rolls back all writes,internal,internal,True,True,85.205
+unclean subprocess exit before commit,73,73,True,True,
+finish accepted after subprocess exit,accepted,accepted,True,True,64.034
+recovery cannot replay,epoch,epoch,True,True,0.1
+retired owner denied,owner,owner,True,True,32.609
+clock rollback denied,clock,clock,True,True,0.119
+new owner authorizes,accepted,accepted,True,True,40.484
+retired owner cannot re-enroll,target,target,True,True,0.131
+rotate to fresh enrolled target,accepted,accepted,True,True,47.929
+external checkpoint detects stale snapshot,rejected,rejected,True,True,
